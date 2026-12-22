@@ -16,6 +16,12 @@ A small delta wing, built in spring 2023. It took off from the ground, climbed t
 
 ![Before paint](images/before-paint.jpg)
 
+*Before paint, on furniture wheels.*
+
+![Painted, top view](images/painted-top.jpg)
+
+*After the first coat of paint. The motor and propeller are at the very back.*
+
 ## What went wrong
 
 The center of gravity was too far back. The motor sits at the very end of the plane, and there was not enough weight in the nose to balance it. After liftoff the nose went up by itself, the plane lost speed and the wing stalled.
