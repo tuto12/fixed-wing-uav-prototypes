@@ -4,6 +4,10 @@ My first large build. It took about a month and a half. It got off the ground on
 
 ![Top view](images/prototype-overview-top.png)
 
+![Airframe before paint](images/airframe-before-paint.jpg)
+
+*Glued XPS airframe before painting, September 2023.*
+
 | | |
 |---|---|
 | Wingspan | ~1.8 m |
@@ -19,7 +23,13 @@ Ailerons and elevator are moved by servos. The landing gear is electric and retr
 
 ## What went wrong
 
-The plane was very hard to steer on the ground. The nose wheel was loosely connected to its servo and to the body, so bumps on the runway turned it by themselves. You can see the plane turn at the end of [the ground run video](images/ground-run-test.mp4).
+The plane was very hard to steer on the ground. The nose wheel was loosely connected to its servo and to the body, so bumps on the runway turned it by themselves. On a good run it went more or less straight:
+
+![Ground run](images/ground-run.gif)
+
+And on a bad one it turned sideways ([full video](images/ground-run-test.mp4)):
+
+![Plane turning on the runway](images/ground-run-turn.gif)
 
 On the last run it lifted off, rolled to one side straight away, went off course and crashed.
 
