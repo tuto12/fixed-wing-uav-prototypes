@@ -15,17 +15,6 @@ Four RC airplanes I designed and built in Armenia between 2023 and 2025, from fo
 | 2 | [1.8 m ABS plastic airplane](drone-2-reinforced-uav-platform/description.md) | never took off | far too heavy for the motor |
 | 3 | [Delta wing with a ducted fan](drone-3-delta-wing-UAV/description.md) | nose dropped in hand launches | center of gravity too far forward, too little speed |
 
-<table>
-<tr>
-<td width="50%"><img src="drone-0-first-delta-wing/images/before-paint.jpg" alt="Prototype 0"><br><b>0.</b> My first airplane.</td>
-<td width="50%"><img src="drone-1-large-fixed-wing/images/airframe-before-paint.jpg" alt="Prototype 1"><br><b>1.</b> The 1.8 m foam airplane before paint.</td>
-</tr>
-<tr>
-<td width="50%"><img src="drone-2-reinforced-uav-platform/images/airframe-labeled.jpg" alt="Prototype 2"><br><b>2.</b> The plastic one, with the metal profile inside.</td>
-<td width="50%"><img src="drone-3-delta-wing-UAV/images/layout.jpg" alt="Prototype 3"><br><b>3.</b> The ducted fan delta on the workbench.</td>
-</tr>
-</table>
-
 ## How one led to the next
 
 The first delta wing was tail-heavy. I blamed the shape and built a long straight wing with a tail instead.
@@ -47,8 +36,6 @@ Everything was cut, glued and sanded by hand.
 *Sanding the wing of prototype 3.*
 
 Some parts came from whatever was around. The air intake of prototype 3 is a Georgian energy drink can.
-
-![Fan mount of prototype 3](drone-3-delta-wing-UAV/images/fan-mount.jpg)
 
 The transmitter is a FlySky FS-i6X.
 
